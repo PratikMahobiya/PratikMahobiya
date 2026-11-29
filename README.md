@@ -16,70 +16,61 @@ I specialize in Python, Django, Flask, REST APIs, backend architecture, system d
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Languages & Backend**
-- Python
-- Django & Django REST Framework
-- Flask
-- REST API Development
+**Languages & Frameworks:** Python, Django, Django REST Framework, Flask
 
-**Architecture & Engineering**
-- System Design
-- Microservices Architecture
-- Distributed Systems
-- Backend Architecture
-- Monolith Decoupling
-- Database Optimization
+**Backend & Architecture:** REST APIs, Microservices, System Design, Redis, Celery
 
-**Databases & Processing**
-- PostgreSQL
-- MongoDB
-- Azure SQL Database
-- Redis
-- Celery
-- Multithreading & Multiprocessing
-- ThreadPoolExecutor
+**Databases:** PostgreSQL, MongoDB, Azure SQL
 
-**Cloud & Infrastructure**
-- AWS (S3, SQS)
-- Microsoft Azure (Azure Functions, ADLS)
-- DigitalOcean
-- Render
-- NGINX
-- CI/CD
+**Cloud & DevOps:** AWS (S3, SQS), Azure (Functions, ADLS), Docker, Render, NGINX
 
-**Integrations & Tools**
-- WebSockets
-- Webhooks
-- Zerodha KiteConnect
-- Angel One SmartAPI
-- Fyers API
-- CoinDCX API
-- MetaTrader5
-- Git, Postman, Jira
+**Other Technologies:** WebSockets, Threading, ThreadPoolExecutor, Third-party API Integrations, Git
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Projects & Engineering Experience
+
+Over the years, I have worked on multiple backend applications and engineering projects across different domains, including healthcare, enterprise data migration, notification systems, automation, and algorithmic trading.
 
 ### 1. AutoXP – Multi-Broker Algorithmic Trading Platform
 
 **Tech Stack:** Python, Django, WebSockets, REST APIs, ThreadPoolExecutor
 
-- Architected a multi-broker algorithmic trading platform supporting stocks, derivatives, cryptocurrency, and forex.
+- Developed a multi-broker algorithmic trading platform supporting equities, F&O, and cryptocurrency.
 - Integrated Angel One SmartAPI, Zerodha KiteConnect, Fyers, CoinDCX, and MetaTrader5.
-- Implemented concurrent market data processing, strategy execution, and order processing.
-- Built real-time WebSocket market data ingestion and automated trade execution workflows.
+- Implemented concurrent market data processing using WebSockets, threads, and ThreadPoolExecutor.
+- Built automated strategy execution, order placement, and trade management workflows.
+- Supports both live trading and paper trading.
+- Developed a centralized Django Admin interface for trading operations.
 - Integrated WhatsApp, SMS, and email notifications.
 
 ### 2. ADS – Alert Distribution System
 
 **Tech Stack:** Python, Flask, AWS SQS, REST APIs, Cron Jobs
 
-- Developed an alert distribution service for Email, WhatsApp, Microsoft Teams, Slack, and Zoom.
+- Developed a notification distribution system supporting Email, WhatsApp, Microsoft Teams, Slack, and Zoom.
 - Implemented asynchronous notification processing using AWS SQS.
-- Built subscription-based alert retrieval, distribution, and delivery tracking workflows.
+- Built subscription-based notification workflows and delivery tracking.
+
+### 3. Enterprise Data Migration – UBS
+
+**Tech Stack:** Python, Azure Functions, Azure SQL Database, Azure Data Lake Storage
+
+- Working on data migration workflows from source systems to Azure SQL Database.
+- Developed Python-based transformation and content-processing logic using Azure Functions.
+- Implemented file content processing and storage workflows involving Azure Data Lake Storage.
+
+### 4. Healthcare & Enterprise Backend Applications
+
+**Tech Stack:** Python, Django, Flask, REST APIs, Redis, AWS
+
+- Worked on backend development for enterprise and healthcare applications.
+- Designed backend components, REST APIs, and microservices.
+- Implemented Redis-based caching, improving API response times by 65% and application throughput by 40%.
+- Integrated AWS S3, SQS, SendGrid, and external third-party services.
+- Contributed to monolith decoupling and backend performance optimization.
 
 ---
 
@@ -95,8 +86,8 @@ I specialize in Python, Django, Flask, REST APIs, backend architecture, system d
 **Technical Leadership**
 - Led teams of 3–5 developers for 2+ years.
 - Drove technical decisions, code reviews, task allocation, and mentoring.
-- Designed backend components and microservices architecture.
-- Improved API response times by 65% and application throughput by 40% through Redis-based caching.
+- Collaborated with stakeholders and contributed to technical discussions.
+- Participated in developer interviews and technical evaluations.
 
 ---
 
